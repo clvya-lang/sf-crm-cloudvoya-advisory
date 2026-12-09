@@ -1,0 +1,12 @@
+{
+  "orgName": "Cloudvoya Data Asset & Salesforce Advisory CRM",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

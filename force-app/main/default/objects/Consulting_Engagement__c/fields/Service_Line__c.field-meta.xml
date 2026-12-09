@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Line__c</fullName>
+    <label>Service Line</label>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Data Asset Advisory</fullName>
+                <default>true</default>
+                <label>Data Asset Advisory</label>
+            </value>
+            <value>
+                <fullName>Data Cleansing &amp; Dedup</fullName>
+                <default>false</default>
+                <label>Data Cleansing &amp; Dedup</label>
+            </value>
+            <value>
+                <fullName>Salesforce Data Modeling</fullName>
+                <default>false</default>
+                <label>Salesforce Data Modeling</label>
+            </value>
+            <value>
+                <fullName>Admin Training</fullName>
+                <default>false</default>
+                <label>Admin Training</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

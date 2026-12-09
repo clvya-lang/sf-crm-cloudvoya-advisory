@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Dataset_Readiness_Audit__c",
+        "referenceId": "Dataset_Readiness_Audit__cRef1"
+      },
+      "Name": "DRA-2026-001",
+      "Consulting_Engagement__c": "@Consulting_Engagement__cRef2",
+      "Duplicate_Rate_Percent__c": 3.2,
+      "Null_Rate_Percent__c": 1.8,
+      "PII_Anonymized__c": true
+    }
+  ]
+}

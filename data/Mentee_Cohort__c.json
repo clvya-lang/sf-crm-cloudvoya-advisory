@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Mentee_Cohort__c",
+        "referenceId": "Mentee_Cohort__cRef1"
+      },
+      "Name": "Cohort Q4-2026 Admin Track",
+      "Target_Certification__c": "Administrator",
+      "Mock_Exam_Score__c": 86.0,
+      "Certified__c": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PII_Anonymized__c</fullName>
+    <label>PII Anonymized for Testing</label>
+    <type>Checkbox</type>
+    <defaultValue>false</defaultValue>
+</CustomField>
